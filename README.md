@@ -24,7 +24,6 @@ SPAWN:    Cologne, Germany 📍 (UTC+01:00)
 
 === INVENTORY & SKILLS ===
 - 🐍 Python        [████████░░] 80%
-- 🖥️ OS Dev        [██████░░░░] 60%
 - ☕ Caffeine      [██████████] 100%
 ```
 
